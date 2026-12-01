@@ -1,0 +1,31 @@
+{
+  "radar": "Radar Empresarial",
+  "data": "01 · dez · 2026",
+  "kicker": "STJ · Execução e penhora",
+  "tag": "Decisão recente",
+  "bgword": "40",
+  "manchete_html": "STJ vai decidir se a impenhorabilidade de <em>40 salários mínimos</em> vale para a conta da empresa",
+  "lead": "A Corte Especial reconheceu a relevância da questão no REsp 2.263.604 e determinou a suspensão de processos sobre o tema.",
+  "fonte": "STJ, REsp 2.263.604, tema de relevância 1.484 (segundo Migalhas)",
+  "fonte_url": "migalhas.com.br › 30/11/2026",
+  "data_fonte": "30/11/2026",
+  "status": "relevância reconhecida; o mérito ainda não foi julgado",
+  "gancho_html": "Conta bloqueada em execução: a empresa pode <em>contar com a impenhorabilidade?</em>",
+  "impacto_titulo": "O que muda para quem tem execução em curso",
+  "impactos": [
+    {"t": "A tese segue em aberto", "p": "O STJ ainda vai dizer se o art. 833, X, do CPC alcança pessoa jurídica. Até lá, não há regra definida."},
+    {"t": "Penhora em conta afeta o caixa", "p": "Valor bloqueado em conta-corrente pode travar folha, fornecedores e tributos do mês."},
+    {"t": "Processos sobre o tema podem parar", "p": "A suspensão alcança processos que discutem a matéria, o que pode mudar o ritmo de cada execução."}
+  ],
+  "risco": "Tratar a impenhorabilidade como regra, antes do julgamento, pode deixar a empresa sem estratégia quando o bloqueio chegar.",
+  "acao_titulo": "Três medidas para o financeiro e o jurídico",
+  "acoes": [
+    "Mapear as execuções em curso e quais discutem penhora em conta.",
+    "Organizar a origem dos valores nas contas e os documentos que a comprovam.",
+    "Analisar cada caso antes de sustentar a tese e acompanhar o julgamento do tema."
+  ],
+  "produto": "Contencioso Estratégico e Gestão de Execução",
+  "cta_titulo": "Eu ajudo sua empresa a organizar a execução.",
+  "cta_texto": "Contencioso Estratégico e Gestão de Execução: leitura de cada processo, proteção do caixa e acompanhamento do tema no STJ.",
+  "n_cards": 3
+}

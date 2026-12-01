@@ -1,0 +1,31 @@
+{
+  "radar": "Radar Trabalhista",
+  "data": "01 · dez · 2026",
+  "kicker": "TST · Convenção coletiva",
+  "tag": "Decisão recente",
+  "bgword": "112",
+  "manchete_html": "TST define as condições para a empresa <em>custear benefícios</em> previstos em convenção coletiva",
+  "lead": "Em recurso repetitivo, o Pleno firmou tese: contribuição patronal direta ao sindicato é inválida; benefício assistencial exige transparência e prestação de contas.",
+  "fonte": "TST, IRR Tema 112 (segundo Conjur e Contábeis)",
+  "fonte_url": "conjur.com.br › 29/11/2026",
+  "data_fonte": "25/11/2026",
+  "status": "tese fixada por maioria; requisitos valem para normas coletivas celebradas após a publicação do acórdão",
+  "gancho_html": "Sua convenção coletiva exige pagamento? Você sabe <em>para onde vai o recurso?</em>",
+  "impacto_titulo": "O que a tese muda para o empregador",
+  "impactos": [
+    {"t": "Contribuição ao sindicato é inválida", "p": "Norma coletiva que obrigue a empresa a repassar valor direto ao sindicato profissional não se sustenta."},
+    {"t": "Benefício assistencial tem condições", "p": "Benefícios definidos, recursos separados, gestão especializada ou paritária e contas anuais auditadas."},
+    {"t": "Faltou requisito, muda a prova", "p": "Se a norma não cumpre as condições, cabe ao sindicato demonstrar que o valor foi todo aplicado em benefícios."}
+  ],
+  "risco": "Sem revisar as cláusulas, a empresa segue pagando sem acesso à prestação de contas e sem prova para discutir a cobrança.",
+  "acao_titulo": "Três medidas para o RH e o jurídico",
+  "acoes": [
+    "Listar as cláusulas de custeio das convenções e acordos que a empresa aplica.",
+    "Pedir ao sindicato ou à gestora o regulamento e a prestação de contas anual.",
+    "Guardar comprovantes e registrar a posição da empresa antes da próxima negociação coletiva."
+  ],
+  "produto": "Diagnóstico Trabalhista Preventivo",
+  "cta_titulo": "Eu ajudo seu RH a revisar essas cláusulas.",
+  "cta_texto": "Diagnóstico Trabalhista Preventivo: mapa das obrigações coletivas, riscos e plano de ação de 30 dias para a sua operação.",
+  "n_cards": 3
+}
