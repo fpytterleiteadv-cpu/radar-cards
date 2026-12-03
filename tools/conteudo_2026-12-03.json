@@ -1,0 +1,31 @@
+{
+  "radar": "Radar Trabalhista",
+  "data": "03 · dez · 2026",
+  "kicker": "TST · Assédio e discriminação",
+  "tag": "Decisão recente",
+  "bgword": "R$ 50 mil",
+  "manchete_html": "TST: demitir o agressor <em>não afasta a responsabilidade da empresa</em> por racismo entre colegas",
+  "lead": "A 3ª Turma reconheceu a responsabilidade objetiva do empregador e fixou R$ 50 mil por danos morais a trabalhadora vítima de injúria racial de um colega.",
+  "fonte": "TST, 3ª Turma, RR 10993-24.2022 (segundo Migalhas)",
+  "fonte_url": "migalhas.com.br › 30/11/2026",
+  "data_fonte": "30/11/2026",
+  "status": "decisão unânime de Turma; cabimento de recurso não informado",
+  "gancho_html": "Sua empresa puniu o agressor. Isso <em>basta para se proteger?</em>",
+  "impacto_titulo": "O que a decisão muda para o empregador",
+  "impactos": [
+    {"t": "Punir depois não apaga o dano", "p": "A justa causa do agressor não afastou a responsabilidade da empresa, que já havia apurado o caso."},
+    {"t": "Responsabilidade objetiva", "p": "A empresa responde pelo ambiente de trabalho, independentemente de ter autorizado a conduta."},
+    {"t": "O foco passa para a prevenção", "p": "Política escrita, canal de denúncia e treinamento antes do episódio pesam mais do que a resposta depois dele."}
+  ],
+  "risco": "Sem prevenção documentada, a empresa pode responder por indenização mesmo depois de apurar o caso e punir o responsável.",
+  "acao_titulo": "Três medidas para o RH e as lideranças",
+  "acoes": [
+    "Política escrita de respeito e combate à discriminação, com ciência assinada pelos empregados.",
+    "Canal de denúncia acessível, com apuração registrada e acompanhamento da vítima.",
+    "Treinamento periódico de gestores sobre como reconhecer e agir diante de ofensas."
+  ],
+  "produto": "Programa de Blindagem Trabalhista",
+  "cta_titulo": "Eu ajudo seu RH a prevenir esse risco.",
+  "cta_texto": "O Programa de Blindagem Trabalhista estrutura política, canal, procedimento e treinamento de gestores, a partir de um Diagnóstico Trabalhista Preventivo.",
+  "n_cards": 3
+}
