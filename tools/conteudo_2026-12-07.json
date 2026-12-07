@@ -1,0 +1,41 @@
+{
+  "radar": "Radar Empresarial",
+  "data": "07 · dez · 2026",
+  "kicker": "Liberdade Econômica",
+  "titulo_html": "STF valida menos burocracia para atividades de baixo risco. E a <em>fiscalização depois?</em>",
+  "lead": "Plenário manteve a dispensa de autorização prévia e a aprovação tácita, com limites. A fiscalização posterior continua.",
+  "fonte": "Supremo Tribunal Federal (STF), ADI 6528",
+  "status": "decisão de mérito do Plenário, por maioria; acórdão e eventual recurso não informados",
+  "impacto_titulo": "O que muda e o que não muda para a empresa",
+  "impactos": [
+    {
+      "t": "Menos autorização prévia, não menos controle",
+      "p": "Atividades de baixo risco seguem sujeitas à fiscalização posterior pelos órgãos competentes."
+    },
+    {
+      "t": "Silêncio do órgão não vale sempre",
+      "p": "A aprovação por decurso de prazo é exceção e não vale quando houver proibição em lei."
+    },
+    {
+      "t": "Licenciamento ambiental fica de fora",
+      "p": "As medidas de simplificação não se aplicam ao licenciamento ambiental."
+    }
+  ],
+  "risco": "A empresa que opera sem autorização prévia, mas sem documentação organizada, chega à vistoria sem como demonstrar que está regular.",
+  "acao_titulo": "Três medidas antes da próxima vistoria",
+  "acoes": [
+    "Confirmar com o órgão competente a classificação de risco da sua atividade.",
+    "Guardar protocolos, prazos e comprovantes de cada pedido feito a órgãos públicos.",
+    "Manter um dossiê de regularidade: contrato social, registros, licenças e contratos-chave."
+  ],
+  "produto": "Quick Start Jurídico",
+  "cta_titulo": "Eu ajudo sua empresa a chegar organizada à fiscalização.",
+  "cta_texto": "Quick Start Jurídico: estrutura a base documental e contratual da operação, com Consultoria 360 para acompanhamento contínuo.",
+  "n_cards": 3,
+  "tag": "Decisão recente",
+  "bgword": "6×3",
+  "fonte_url": "noticias.stf.jus.br › notícias",
+  "manchete_html": "STF valida regras da Lei de Liberdade Econômica para <em>atividades de baixo risco</em>",
+  "data_fonte": "02/12/2026",
+  "gancho_html": "Menos burocracia na abertura. E a <em>fiscalização depois?</em>"
+}
