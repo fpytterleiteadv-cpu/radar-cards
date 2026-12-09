@@ -1,0 +1,31 @@
+{
+  "radar": "Radar Trabalhista",
+  "data": "09 · dez · 2026",
+  "kicker": "Jornada · Regimes especiais",
+  "tag": "Nova regra",
+  "bgword": "16/12",
+  "manchete_html": "MTE publica regras para <em>jornadas especiais</em> após o fim da 6x1: compensação só com acordo coletivo",
+  "lead": "A Portaria 2.141/2026 define como compensar horas e adiar folgas em mineração, transporte, telemarketing e outras categorias, e fixa a transição do teleatendimento a partir de 16/12.",
+  "fonte": "Ministério do Trabalho e Emprego (Portaria MTE 2.141/2026)",
+  "fonte_url": "gov.br › trabalho-e-emprego",
+  "data_fonte": "03/12/2026",
+  "status": "portaria publicada no DOU em 03/12/2026",
+  "gancho_html": "Sua escala especial tem <em>acordo coletivo</em> que sustente a compensação?",
+  "impacto_titulo": "Onde a operação precisa se ajustar",
+  "impactos": [
+    {"t": "Compensação depende de instrumento coletivo", "p": "Telemarketing, mineração de subsolo, radialismo e outras categorias só compensam jornada por acordo ou convenção coletiva."},
+    {"t": "Folga adiada tem regra e prazo", "p": "Em ciclos fora da base (mineração remota, transporte de longa distância), as folgas são usufruídas logo após o retorno, sem saldo para o ciclo seguinte."},
+    {"t": "Teleatendimento entra em transição", "p": "A partir de 16/12/2026, o limite cai para 36h semanais, com revisão ergonômica e do PGR."}
+  ],
+  "risco": "Escala mantida sem instrumento coletivo adequado e sem registro das folgas pode gerar horas extras, pagamento em dobro de repouso e questionamento em fiscalização.",
+  "acao_titulo": "Três medidas para esta semana",
+  "acoes": [
+    "Mapear quais equipes têm regime especial ou ciclo fora da base e qual instrumento coletivo as ampara.",
+    "Registrar repousos devidos, concedidos e pendentes de forma que possa ser apresentada à fiscalização.",
+    "No teleatendimento, revisar a avaliação ergonômica e o PGR antes da transição de 16/12."
+  ],
+  "produto": "Diagnóstico Trabalhista Preventivo",
+  "cta_titulo": "Eu ajudo seu RH a adequar a escala.",
+  "cta_texto": "Diagnóstico de jornada, instrumentos coletivos e registros, com plano de ação para a sua operação.",
+  "n_cards": 3
+}
