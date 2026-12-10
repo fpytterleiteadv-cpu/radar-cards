@@ -1,0 +1,32 @@
+{
+  "radar": "Radar Empresarial",
+  "data": "10 · dez · 2026",
+  "kicker": "Economia · Tributário",
+  "titulo_html": "Nota fiscal de serviço ganha novo modelo com <em>IBS e CBS</em>. Sua emissão já está adaptada?",
+  "lead": "A Receita Federal informa que o novo modelo da NFS-e vale desde 7/12. Até o fim do ano, nota sem IBS e CBS não é rejeitada, mas já é tratada como desconformidade.",
+  "fonte": "Receita Federal, notícia de 07/12/2026",
+  "status": "em vigor desde 07/12/2026; parte do Simples Nacional em janeiro/2027",
+  "impacto_titulo": "O que muda para quem emite NFS-e",
+  "impactos": [
+    {"t": "Novo modelo já em vigor", "p": "A nota ganha campos de IBS e CBS, do Simples Nacional, de locações e de operações de condomínio."},
+    {"t": "Tolerância até o fim de 2026", "p": "Nota sem IBS e CBS não é rejeitada neste ano, mas já é tratada como desconformidade."},
+    {"t": "Sistema próprio exige conferência", "p": "Quem emite por programa próprio deve confirmar com o fornecedor se ele está adaptado ao novo modelo."}
+  ],
+  "risco": "Sem ajuste até a virada do ano, a empresa pode ter notas rejeitadas, atraso na cobrança dos clientes e desconformidade sujeita a sanções, segundo a Receita.",
+  "acao_titulo": "Três medidas antes de janeiro",
+  "acoes": [
+    "Conferir com o contador e com o fornecedor do sistema se a emissão já usa o novo modelo da NFS-e.",
+    "Revisar os dados que alimentam a nota: cadastro de clientes, descrição dos serviços e contratos de locação.",
+    "Definir quem responde pela rotina fiscal e guardar o registro das conferências feitas."
+  ],
+  "produto": "Quick Start Jurídico",
+  "cta_titulo": "Eu ajudo sua empresa a organizar a base jurídica da operação.",
+  "cta_texto": "Quick Start Jurídico: estrutura contratos e rotinas da empresa, com Consultoria 360 para o acompanhamento contínuo.",
+  "n_cards": 3,
+  "tag": "Nova regra",
+  "bgword": "NFS-e",
+  "fonte_url": "gov.br › receitafederal › notícias",
+  "manchete_html": "Nota fiscal de serviço nacional ganha novo modelo com <em>IBS e CBS</em>",
+  "data_fonte": "07/12/2026",
+  "gancho_html": "Sua nota de serviço já sai com <em>IBS e CBS</em>?"
+}
