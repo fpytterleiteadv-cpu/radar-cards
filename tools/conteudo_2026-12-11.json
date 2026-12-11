@@ -1,0 +1,32 @@
+{
+  "radar": "Radar Empresarial",
+  "data": "11 · dez · 2026",
+  "kicker": "Economia · Tributário",
+  "titulo_html": "Senado fixa em <em>10,5%</em> a alíquota de referência da CBS para 2027. Seus contratos já preveem o novo tributo?",
+  "lead": "O Plenário do Senado aprovou em 9/12 a alíquota de referência da CBS, que substitui PIS e Cofins em 2027. O texto segue para promulgação.",
+  "fonte": "Agência Senado, 09/12/2026 (PRS 76/2026)",
+  "status": "aprovada pelo Plenário em 09/12/2026; segue para promulgação",
+  "impacto_titulo": "O que muda para a empresa em 2027",
+  "impactos": [
+    {"t": "Alíquota de referência definida", "p": "A CBS fica em 10,5%, abaixo dos 11,3% calculados pelo TCU, e substitui PIS e Cofins em 2027."},
+    {"t": "Crédito depende do documento fiscal", "p": "A matéria cita créditos condicionados a documentos fiscais e split payment entre os mecanismos da CBS."},
+    {"t": "Contratos que atravessam a virada", "p": "Contratos com vigência em 2027 precisam deixar claro quem arca com a mudança de carga tributária."}
+  ],
+  "risco": "Sem revisão, contratos de preço fechado e com cláusula tributária genérica podem transferir à empresa o custo da mudança e pressionar a margem em 2027.",
+  "acao_titulo": "Três medidas antes de janeiro",
+  "acoes": [
+    "Mapear os contratos com vigência em 2027 que tenham preço fechado ou cláusula de repasse de tributos.",
+    "Incluir cláusula de ajuste por mudança de carga tributária nos contratos novos e nas renovações.",
+    "Alinhar com o contador a emissão de documentos fiscais completos, já que os créditos dependem deles."
+  ],
+  "produto": "Check-up Contratual",
+  "cta_titulo": "Eu ajudo sua empresa a revisar os contratos antes da virada tributária.",
+  "cta_texto": "Check-up Contratual: analisa cláusulas de preço, reajuste e repasse de tributos, com Consultoria 360 para o acompanhamento contínuo.",
+  "n_cards": 3,
+  "tag": "Alta repercussão",
+  "bgword": "10,5%",
+  "fonte_url": "senado.leg.br › notícias › reforma tributária",
+  "manchete_html": "Senado fixa em <em>10,5%</em> a alíquota de referência da CBS para 2027",
+  "data_fonte": "09/12/2026",
+  "gancho_html": "Seus contratos já preveem a <em>CBS</em> a partir de 2027?"
+}
