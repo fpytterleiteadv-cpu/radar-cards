@@ -1,0 +1,31 @@
+{
+  "radar": "Radar Trabalhista",
+  "data": "16 · dez · 2026",
+  "kicker": "Escala 5x2 · STF",
+  "tag": "Alta repercussão",
+  "bgword": "7 a 3",
+  "manchete_html": "STF decide por 7 a 3: <em>jornada de 42 horas vale desde 16/12</em>, sem adiamento geral",
+  "lead": "O Plenário rejeitou adiar a transição prevista na EC 141/2026. Em sessão virtual encerrada em 15/12, a maioria seguiu o relator, ministro Flávio Dino. Divergiram Fux, Fachin e Mendonça.",
+  "fonte": "STF · ADIs 8.041, 8.042, 8.051 e 8.052",
+  "fonte_url": "noticias.stf.jus.br › plenário virtual",
+  "data_fonte": "15/12/2026",
+  "status": "julgamento virtual concluído (7 a 3); transição em curso desde 16/12",
+  "gancho_html": "<em>Começou hoje.</em> Sua escala 5x2 está documentada?",
+  "impacto_titulo": "O que muda na prática",
+  "impactos": [
+    {"t": "42 horas e dois repousos, já", "p": "A jornada máxima semanal passa a 42 horas, com dois repousos remunerados, desde 16/12/2026. A meta de 40 horas segue para dezembro de 2027."},
+    {"t": "Sem adiamento geral", "p": "O relator afirmou que dificuldades de implementação devem ser tratadas caso a caso, e não por adiamento para todos. A empresa precisa se organizar já."},
+    {"t": "Divisão das 42h em debate", "p": "A distribuição em cinco dias de até 8h24, sem adicional sobre os 24 minutos, foi questionada pelo ministro Fachin. Quem adotar esse desenho deve registrar a escolha e a base."}
+  ],
+  "risco": "Escala adotada sem registro por setor, ponto ajustado e base documental pode gerar horas extras, disputa sobre acordos coletivos e questionamento em fiscalização ou reclamação trabalhista.",
+  "acao_titulo": "Três medidas esta semana",
+  "acoes": [
+    "Formalizar por escrito a escala de cada setor desde 16/12, com comunicação aos gestores e ao DP.",
+    "Conferir se o ponto e a folha refletem as 42h e se acordos e convenções têm cláusulas ligadas às 44h ou à 6x1; abrir a renegociação por proposta escrita.",
+    "Guardar as evidências da decisão: simulação de folha, banco de horas, atas e comunicados à equipe."
+  ],
+  "produto": "Consultoria de Adequação à Escala 5x2",
+  "cta_titulo": "Eu ajudo sua empresa a manter a escala 5x2 em dia.",
+  "cta_texto": "A Consultoria de Adequação à Escala 5x2 começa pelo Diagnóstico Trabalhista Preventivo: escala por setor, folha, ponto e revisão dos acordos.",
+  "n_cards": 3
+}
