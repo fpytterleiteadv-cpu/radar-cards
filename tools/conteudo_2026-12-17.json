@@ -1,0 +1,32 @@
+{
+  "radar": "Radar Empresarial",
+  "data": "17 · dez · 2026",
+  "kicker": "Economia · Tributário",
+  "titulo_html": "Receita e Comitê Gestor do IBS unificam as regras de <em>18 documentos fiscais</em> eletrônicos.",
+  "lead": "O Ato Conjunto RFB/CGIBS nº 12/2026 define quando emitir, quem emite e como cancelar ou corrigir NF-e, NFC-e, NFS-e, CT-e e outros documentos, com regras iguais em todo o país.",
+  "fonte": "Receita Federal e CGIBS, Ato Conjunto nº 12/2026",
+  "status": "ato de 09/12/2026, divulgado em 14/12; novos prazos de cancelamento valem a partir de 01/01/2028, segundo o CGIBS",
+  "impacto_titulo": "O que o ato define para quem emite nota",
+  "impactos": [
+    {"t": "18 documentos, uma regra nacional", "p": "NF-e, NFC-e, NFS-e, CT-e, MDF-e e outros passam a seguir regras uniformes de emissão e de eventos, como cancelamento, substituição e complementação."},
+    {"t": "Prazos de cancelamento mais claros", "p": "Segundo o CGIBS, os novos prazos nacionais de cancelamento de nove tipos de documento só produzem efeitos a partir de 01/01/2028, e 2027 fica para adequações."},
+    {"t": "Sem recomeçar a adaptação", "p": "O ato não altera alíquotas, base de cálculo nem quem paga o tributo, e o CGIBS informa que não exige reiniciar a adaptação de sistemas já feita."}
+  ],
+  "risco": "Rotina de emissão desalinhada com o ato pode gerar notas rejeitadas, correções em cascata e divergência entre fornecedor, cliente e fisco. Contrato que não diz quem emite e quem corrige o documento deixa a discussão para depois.",
+  "acao_titulo": "Três medidas para começar agora",
+  "acoes": [
+    "Mapear quais documentos a empresa emite ou recebe e quem responde por cada rotina.",
+    "Perguntar ao contador e ao fornecedor do sistema como o ato será aplicado à emissão, ao cancelamento e à correção.",
+    "Revisar contratos com clientes e fornecedores: quem emite, quem corrige e como se comunica o cancelamento."
+  ],
+  "produto": "Quick Start Jurídico + Consultoria 360",
+  "cta_titulo": "Eu ajudo sua empresa a alinhar contratos e rotinas às novas regras.",
+  "cta_texto": "O Quick Start Jurídico organiza contratos e rotinas da operação, e a Consultoria 360 acompanha as mudanças da reforma com você e seu contador.",
+  "n_cards": 3,
+  "tag": "Nova regra",
+  "bgword": "18",
+  "fonte_url": "cgibs.gov.br › notícias",
+  "manchete_html": "Receita e Comitê Gestor do IBS unificam as regras de <em>18 documentos fiscais</em> eletrônicos",
+  "data_fonte": "14/12/2026",
+  "gancho_html": "Sua nota fiscal segue as <em>novas regras</em> do IBS e da CBS?"
+}
