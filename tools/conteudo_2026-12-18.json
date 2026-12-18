@@ -1,0 +1,32 @@
+{
+  "radar": "Radar Empresarial",
+  "data": "18 · dez · 2026",
+  "kicker": "Economia · Tributário",
+  "titulo_html": "CBS e IBS: Receita e Comitê Gestor ampliam os <em>prazos de pagamento</em> de janeiro a outubro de 2027.",
+  "lead": "O Ato Conjunto RFB/CGIBS nº 15/2026 fixa, em caráter excepcional e transitório, novos vencimentos do saldo de CBS e IBS e exige antecipação de um valor estimado no mês seguinte.",
+  "fonte": "Receita Federal e CGIBS, Ato Conjunto RFB/CGIBS nº 15/2026",
+  "status": "ato de 14/12/2026, em vigor desde a publicação no DOU; vale para apurações de jan a out/2027 e não altera alíquotas nem base de cálculo",
+  "impacto_titulo": "O que muda no caixa da empresa",
+  "impactos": [
+    {"t": "Saldo com mais prazo", "p": "O saldo definitivo vence no último dia útil do 2º mês seguinte (CBS jan a mai; IBS abr e mai) e, de junho a outubro, no dia 15 do 2º mês seguinte."},
+    {"t": "Estimado no mês seguinte", "p": "Nos períodos com prazo ampliado, o contribuinte antecipa o saldo estimado (débitos menos créditos) até o último dia útil do mês seguinte, salvo se pagar todo o saldo nessa data."},
+    {"t": "Crédito só compensa o mesmo tributo", "p": "O crédito de CBS ou IBS compensa débito do mesmo tributo, ainda não vencido, de período anterior. A importação de bens fica fora do regime."}
+  ],
+  "risco": "Se o financeiro e o contador seguirem o calendário antigo, a empresa pode perder um vencimento ou pagar a CBS antes do necessário. Preço, repasse e prazo de pagamento nos contratos também ficam descasados do novo fluxo de caixa.",
+  "acao_titulo": "Três medidas antes de janeiro",
+  "acoes": [
+    "Montar com o contador o calendário de CBS e IBS de 2027, mês a mês, com responsável por cada vencimento.",
+    "Simular o caixa com o estimado antecipado e decidir, por mês, se compensa pagar o saldo inteiro na primeira data.",
+    "Revisar contratos de venda e de fornecimento: como o tributo entra no preço, quem repassa e em que prazo."
+  ],
+  "produto": "Quick Start Jurídico + Consultoria 360",
+  "cta_titulo": "Eu ajudo sua empresa a alinhar contratos e rotinas ao novo calendário.",
+  "cta_texto": "O Quick Start Jurídico organiza contratos e rotinas da operação, e a Consultoria 360 acompanha as mudanças da reforma com você e seu contador.",
+  "n_cards": 3,
+  "tag": "Nova regra",
+  "bgword": "2027",
+  "fonte_url": "gov.br › receitafederal › notícias",
+  "manchete_html": "CBS e IBS: Receita e Comitê Gestor ampliam os <em>prazos de pagamento</em> de jan. a out. de 2027",
+  "data_fonte": "16/12/2026",
+  "gancho_html": "Seu financeiro já tem o <em>calendário da CBS e do IBS</em> de 2027?"
+}
