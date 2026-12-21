@@ -1,0 +1,32 @@
+{
+  "radar": "Radar Empresarial",
+  "data": "21 · dez · 2026",
+  "kicker": "Economia · Folha de pagamento",
+  "titulo_html": "STJ reafirma: contribuição previdenciária <em>incide sobre horas extras</em> e adicionais pagos por empresas privadas.",
+  "lead": "A 1ª Seção do STJ reafirmou, por unanimidade, que a Lei 13.485/2017 não alterou a natureza remuneratória das horas extras pagas por empresas privadas (Tema 687).",
+  "fonte": "STJ, 1ª Seção, Tema 687 (relator: Min. Sérgio Kukina)",
+  "status": "tese reafirmada por unanimidade em sessão virtual encerrada em 16/12/2026; precedente qualificado",
+  "impacto_titulo": "O que muda para a folha da empresa",
+  "impactos": [
+    {"t": "Hora extra segue na base", "p": "A contribuição previdenciária continua incidindo sobre horas extras e adicionais pagos por empresa privada."},
+    {"t": "Precedente qualificado", "p": "O STJ identificou ao menos 146 julgados sobre o tema e dispensou a suspensão dos processos, o que orienta as demais instâncias."},
+    {"t": "Custo real da jornada", "p": "Com a transição para 42 horas, escalas e banco de horas pedem conta fechada, com o encargo sobre cada hora extra."}
+  ],
+  "risco": "Quem deixa de recolher a contribuição sobre horas extras, ou sustenta crédito nessa tese, fica exposto a cobrança com juros e multa, sem reserva no orçamento.",
+  "acao_titulo": "Três medidas para esta semana",
+  "acoes": [
+    "Conferir com o contador se a folha recolhe a contribuição sobre horas extras e adicionais e se há discussão ou crédito apoiado na tese contrária.",
+    "Levantar as horas extras por setor e revisar controle de ponto, banco de horas e escalas na transição das 42h.",
+    "Incluir o encargo no custo da hora extra e na provisão da folha de 2027."
+  ],
+  "produto": "Diagnóstico Trabalhista Preventivo",
+  "cta_titulo": "Eu ajudo sua empresa a revisar folha, jornada e horas extras.",
+  "cta_texto": "O Diagnóstico Trabalhista Preventivo mapeia jornada, ponto, banco de horas e folha para identificar onde a empresa está exposta.",
+  "n_cards": 3,
+  "tag": "Decisão recente",
+  "bgword": "Tema 687",
+  "fonte_url": "stj.jus.br › precedentes qualificados",
+  "manchete_html": "STJ reafirma: contribuição previdenciária <em>incide sobre horas extras</em> pagas por empresas privadas",
+  "data_fonte": "17/12/2026",
+  "gancho_html": "Sua folha já considera o <em>encargo sobre as horas extras</em>?"
+}
