@@ -1,0 +1,32 @@
+{
+  "radar": "Radar Empresarial",
+  "data": "22 · dez · 2026",
+  "kicker": "Economia · Piso salarial",
+  "titulo_html": "Salário mínimo vai a <em>R$ 1.743</em> em janeiro: a base da folha sobe 7,5%.",
+  "lead": "O governo confirmou o novo piso de 2027, R$ 122 acima dos atuais R$ 1.621. O cálculo soma a inflação do INPC (4,89%) ao ganho real de 2,5%.",
+  "fonte": "Ministério do Planejamento e Orçamento (via Agência Brasil)",
+  "status": "valor confirmado pelo governo em 18/12/2026; decreto de formalização a publicar",
+  "impacto_titulo": "O que muda no caixa da empresa",
+  "impactos": [
+    {"t": "Folha e reflexos sobem juntos", "p": "Quem paga o piso ou salários próximos ajusta a remuneração a partir de janeiro, com reflexo em férias, 13º salário e FGTS."},
+    {"t": "Convenções e acordos coletivos", "p": "Pisos de categoria e cláusulas que usam o salário mínimo como referência podem pedir revisão de valores."},
+    {"t": "Contratos com mão de obra", "p": "Contratos de terceirização e de serviços com equipe dedicada podem prever repactuação quando o piso muda."}
+  ],
+  "risco": "Sem simular a folha e revisar pisos e contratos antes de janeiro, a diferença aparece só no fechamento do mês, com pagamento a menor, ajuste retroativo e reflexos que poderiam ter sido provisionados.",
+  "acao_titulo": "Três medidas antes de janeiro",
+  "acoes": [
+    "Simular a folha de janeiro com o novo mínimo: cargos no piso ou próximos dele e reflexos em férias, 13º e FGTS.",
+    "Revisar convenção coletiva, acordos e contratos de terceirização que usam o mínimo como referência.",
+    "Documentar a decisão: planilha da simulação, comunicado ao DP e, se for o caso, aditivo contratual."
+  ],
+  "produto": "Diagnóstico Trabalhista Preventivo",
+  "cta_titulo": "Eu ajudo seu RH a se antecipar ao novo piso.",
+  "cta_texto": "O Diagnóstico Trabalhista Preventivo revisa folha, encargos, acordos e contratos e entrega um plano de ajuste para a sua operação.",
+  "n_cards": 3,
+  "tag": "Nova regra",
+  "bgword": "R$ 1.743",
+  "fonte_url": "agenciabrasil.ebc.com.br › economia",
+  "manchete_html": "Salário mínimo sobe para <em>R$ 1.743</em> em janeiro de 2027, alta de 7,5% na base da folha",
+  "data_fonte": "18/12/2026",
+  "gancho_html": "Sua folha de janeiro <em>já está recalculada</em> com o novo piso?"
+}
