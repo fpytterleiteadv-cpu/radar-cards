@@ -1,0 +1,32 @@
+{
+  "radar": "Radar Trabalhista",
+  "data": "23 · dez · 2026",
+  "kicker": "NR-1 · Riscos psicossociais",
+  "titulo_html": "STF prorroga por 90 dias a <em>suspensão das multas</em> da NR-1 sobre riscos psicossociais.",
+  "lead": "A decisão do ministro André Mendonça vale a partir de 23/12. A norma segue em vigor e a fiscalização pode continuar com recomendações.",
+  "fonte": "Supremo Tribunal Federal, ADPF 1.316",
+  "status": "decisão do relator em ADPF; mérito pendente e conciliação em curso",
+  "impacto_titulo": "O que muda e o que não muda na empresa",
+  "impactos": [
+    {"t": "Multa suspensa, norma em vigor", "p": "A suspensão alcança a eficácia punitiva de cinco dispositivos da norma. O dever de gerenciar os riscos psicossociais continua."},
+    {"t": "Fiscalização segue em campo", "p": "Segundo o STF, a fiscalização pode prosseguir, inclusive com a expedição de recomendações."},
+    {"t": "Prazo para se organizar", "p": "São 90 dias a partir de 23/12, enquanto a conciliação conduzida pela AGU não é apresentada ao Supremo."}
+  ],
+  "risco": "Sem inventário, plano de ação e registros dos fatores psicossociais, a empresa chega ao fim da suspensão sem evidências para mostrar à fiscalização e, se houver ação, à Justiça do Trabalho.",
+  "acao_titulo": "Três medidas para usar o prazo",
+  "acoes": [
+    "Incluir sobrecarga, pressão por metas, assédio e organização do trabalho no inventário de riscos do GRO/PGR.",
+    "Definir responsáveis, prazos e medidas de prevenção, ouvindo os empregados e preservando o sigilo das respostas.",
+    "Guardar as evidências: pesquisa aplicada, plano de ação, treinamento de gestores e atas de acompanhamento."
+  ],
+  "produto": "Diagnóstico Trabalhista Preventivo",
+  "cta_titulo": "Eu ajudo seu RH a se organizar antes do fim do prazo.",
+  "cta_texto": "O Diagnóstico Trabalhista Preventivo mapeia os riscos psicossociais da operação, revisa lideranças e documentos e entrega um plano de 30 dias.",
+  "n_cards": 3,
+  "tag": "Decisão recente",
+  "bgword": "NR-1",
+  "fonte_url": "noticias.stf.jus.br › notícias",
+  "manchete_html": "STF prorroga por 90 dias a <em>suspensão de multas</em> da NR-1 sobre riscos psicossociais",
+  "data_fonte": "17/12/2026",
+  "gancho_html": "Sua empresa já mapeou os <em>riscos psicossociais?</em>"
+}
