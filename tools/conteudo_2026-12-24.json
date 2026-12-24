@@ -1,0 +1,32 @@
+{
+  "radar": "Radar Empresarial",
+  "data": "24 · dez · 2026",
+  "kicker": "Economia · Reforma tributária",
+  "titulo_html": "CBS, novo IBS e Imposto Seletivo só começam em <em>1º de março.</em>",
+  "lead": "O ministro Dias Toffoli homologou o acordo entre União, Comitê Gestor do IBS e confederações. Em janeiro e fevereiro de 2027 vale o regime de 31/12/2026.",
+  "fonte": "STF, ADIs 8.053 e 8.071 (via AGU)",
+  "status": "decisão do relator com efeito imediato; referendo do Plenário pendente",
+  "impacto_titulo": "O que muda para a empresa",
+  "impactos": [
+    {"t": "Janeiro e fevereiro seguem o regime atual", "p": "PIS/Pasep, Cofins, IPI, ICMS e ISS continuam nas regras de 31/12/2026. Venda feita em fevereiro segue os tributos antigos."},
+    {"t": "Tempo extra para adaptar sistemas", "p": "O adiamento é descrito como excepcional, único e improrrogável. O bimestre serve para ajustar sistemas, preços e rotinas."},
+    {"t": "Obrigações principais continuam exigíveis", "p": "2027 será de conformidade assistida, com foco em orientação, mas os tributos devidos seguem exigíveis."}
+  ],
+  "risco": "Tratar o adiamento como pausa, e não como prazo, deixa a empresa chegar a março com sistemas, preços e contratos sem ajuste. E o calendário ainda depende do referendo do Plenário.",
+  "acao_titulo": "Três medidas para usar o bimestre",
+  "acoes": [
+    "Manter a apuração dos tributos atuais em janeiro e fevereiro e confirmar com o contador as exigências de documentos fiscais.",
+    "Testar sistemas e revisar a formação de preço dos contratos com vigência após 1º de março.",
+    "Revisar cláusulas de preço, reajuste e repasse tributário nos contratos de longa duração e registrar a decisão."
+  ],
+  "produto": "Check-up Contratual",
+  "cta_titulo": "Eu ajudo sua empresa a chegar a março com os contratos ajustados.",
+  "cta_texto": "O Check-up Contratual revisa cláusulas de preço, reajuste e repasse de tributos e entrega um plano de ajuste para a sua operação.",
+  "n_cards": 3,
+  "tag": "Alta repercussão",
+  "bgword": "1º/03",
+  "fonte_url": "gov.br › agu › notícias",
+  "manchete_html": "STF homologa acordo e adia para <em>1º de março de 2027</em> a cobrança de CBS, novo IBS e Imposto Seletivo",
+  "data_fonte": "21/12/2026",
+  "gancho_html": "Seus contratos de 2027 <em>já consideram a nova data?</em>"
+}
